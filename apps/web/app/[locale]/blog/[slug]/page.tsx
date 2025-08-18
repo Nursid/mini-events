@@ -36,8 +36,8 @@ export const generateMetadata = async ({
 
   return createMetadata({
     title: post._title,
-    description: post.description,
-    image: post.image.url,
+    description: post.description || 'No description available',
+    image: post.image?.url || '/placeholder.jpg',
   });
 };
 

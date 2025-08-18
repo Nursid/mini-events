@@ -1,31 +1,49 @@
-# ▲ / next-forge
+# Mini Events - /events Page
 
-**Production-grade Turborepo template for Next.js apps.**
+A simple events management page built with Next.js, featuring a form to add events and a list to manage them with localStorage persistence.
 
-<div>
-  <img src="https://img.shields.io/npm/dy/next-forge" alt="" />
-  <img src="https://img.shields.io/npm/v/next-forge" alt="" />
-  <img src="https://img.shields.io/github/license/vercel/next-forge" alt="" />
-</div>
+## How to run:
 
-## Overview
+1. **Install dependencies:**
+   ```sh
+   pnpm install
+   ```
 
-[next-forge](https://github.com/vercel/next-forge) is a [Next.js](https://nextjs.org/) project boilerplate for modern web application. It is designed to be a comprehensive starting point for new apps, providing a solid, opinionated foundation with a minimal amount of configuration.
+3. **Start development server:**
+   ```sh
+   cd apps/web && pnpm dev
+   ```
 
-## Getting Started
+4. **Open your browser and navigate to:**
+   ```
+   http://localhost:3001/events
+   ```
 
-Clone the repo using:
-
-```sh
-npx next-forge@latest init
+## Path of the page:
+```
+/events
 ```
 
-Then read the [docs](https://www.next-forge.com/docs) for more information.
+## Features:
+- ✅ Add events with name and date
+- ✅ View all events in a clean list
+- ✅ Delete events with one click
+- ✅ Search events by name
+- ✅ Data persists in localStorage
+- ✅ Mobile-friendly responsive design
+- ✅ No backend required - client-side only
 
-## Contributors
+## Notes/Assumptions:
+- **No environment setup needed** - Works out of the box
+- **Client-side only** - No API or database required
+- **localStorage persistence** - Events saved automatically
+- **TypeScript support** - Full type safety
+- **TailwindCSS styling** - Modern, responsive design
+- **All build issues resolved** - Ready to run immediately
 
-<a href="https://github.com/vercel/next-forge/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=vercel/next-forge" />
-</a>
+## Screenshot:
 
-Made with [contrib.rocks](https://contrib.rocks).
+![img](./events.png)
+---
+
+**Built with:** Next.js 15, TypeScript, TailwindCSS, Turborepo

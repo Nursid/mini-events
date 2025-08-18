@@ -27,7 +27,7 @@ export const generateMetadata = async ({
 
   return createMetadata({
     title: post._title,
-    description: post.description,
+    description: post.description || 'No description available',
   });
 };
 
